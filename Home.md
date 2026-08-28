@@ -1,6 +1,6 @@
-# Emberveil Wiki
+# Veil Wiki
 
-Player-facing reference for Emberveil — what's actually in the game right
+Player-facing reference for Veil — what's actually in the game right
 now, not design aspirations. This is separate from the repo's `docs/`
 folder, which covers contributor-facing material (architecture, testing,
 releases) instead.
