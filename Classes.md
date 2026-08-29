@@ -5,8 +5,10 @@ no character-creation screen yet, so this happens automatically (see
 [Player Stats](Player-Stats) for what these numbers mean). Picking/being
 assigned a class immediately applies its base stats.
 
-Source of truth: `src/main/resources/classes/warrior.json` /
-`mage.json`, applied via `PlayerClass.applyBaseStats`. **If you change
+Source of truth: `mods/core/classes/warrior.json` / `mage.json`, loaded via
+the mod system. Each class defines base stat values and may include optional
+per-level growth curves expressed as formulas (see the `mods/core/stats.json`
+registry for the complete list of stats a class can customize). **If you change
 either class's numbers, update this page in the same change.**
 
 ## Warrior *(default starting class)*
