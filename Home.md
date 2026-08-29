@@ -8,6 +8,7 @@ releases) instead.
 ## Pages
 
 - [Classes](Classes) — playable classes and their base stats
+- [Items](Items) — equipment and items, their effects, and how mods add them
 - [Player Stats](Player-Stats) — what each attribute does and how derived
   combat stats are calculated
 - [Tiles](Tiles) — terrain types, the tile JSON schema, and how mods add
