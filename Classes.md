@@ -5,9 +5,9 @@ no character-creation screen yet, so this happens automatically (see
 [Player Stats](Player-Stats) for what these numbers mean). Picking/being
 assigned a class immediately applies its base stats.
 
-Source of truth: `Warrior.java` / `Mage.java` (`applyBaseStats`). **If you
-change either class's numbers in code, update this page in the same
-change.**
+Source of truth: `src/main/resources/classes/warrior.json` /
+`mage.json`, applied via `PlayerClass.applyBaseStats`. **If you change
+either class's numbers, update this page in the same change.**
 
 ## Warrior *(default starting class)*
 

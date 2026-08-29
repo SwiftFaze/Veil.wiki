@@ -1,8 +1,9 @@
 # Player Stats
 
 Defined in `Stats.java`: six base attributes plus current/max HP and
-current/max Mana. Each class sets these via `applyBaseStats()` — see
-[Classes](Classes) for the actual numbers per class.
+current/max Mana. Each class's base values live in JSON under
+`src/main/resources/classes/` and are applied via `PlayerClass.applyBaseStats()`
+— see [Classes](Classes) for the actual numbers per class.
 
 Source of truth: `Stats.java`. **If a formula here changes (e.g.
 `getAttackPower()`/`getDefense()`), update this page in the same change.**
